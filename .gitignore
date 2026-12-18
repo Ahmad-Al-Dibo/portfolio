@@ -1,0 +1,7 @@
+# Grote downloadbestanden gaan als GitHub Releases, niet in git
+downloads/
+
+# Lokale rommel
+.DS_Store
+Thumbs.db
+*.log
